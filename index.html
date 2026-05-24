@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Portfolio of Loreana Cecchi, computer science student at EPITECH Paris."
+    />
+
+    <title>Loreana Cecchi | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="module" src="script.js"></script>
+
+  <body>
+    <canvas id="three-bg"></canvas>
+
+    <header class="header">
+      <nav class="navbar">
+        <a href="#home" class="logo"> Loreana </a>
+
+        <ul class="nav-links">
+          <li>
+            <a href="#home">Home</a>
+          </li>
+
+          <li>
+            <a href="#about">About</a>
+          </li>
+
+          <li>
+            <a href="#projects">Projects</a>
+          </li>
+
+          <li>
+            <a href="#skills">Skills</a>
+          </li>
+
+          <li>
+            <a href="#growth">Evolution</a>
+          </li>
+
+          <li>
+            <a href="#experiences">Experiences</a>
+          </li>
+
+          <li>
+            <a href="#cv">CV</a>
+          </li>
+
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-content">
+          <div class="hero-text">
+            <p class="hero-tag">Portfolio • EPITECH STUDENT</p>
+
+            <h1>
+              Hello,
+              <span>welcome to my portfolio</span>
+            </h1>
+
+            <p class="hero-description">
+              Computer science student at EPITECH, I develop modern and creative
+              projects with a strong interest in web development, design, user
+              experience and continuous improvement.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary"> See my projects </a>
+
+              <a href="#contact" class="btn btn-secondary"> Contact me </a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <img
+              src="Photo_Cecchi_Loreana.jpeg.jpeg"
+              alt="Loreana Cecchi"
+              class="profile-photo"
+            />
+
+            <h2>Looking for new opportunities and experiences</h2>
+
+            <p>Creative • Perseverant • Serious • Curious</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">About</p>
+
+            <h2 class="section-title">Who am I?</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="card about-card">
+              <h3>My profile</h3>
+
+              <p>
+                I am a computer science student at EPITECH Paris. I am
+                interested in web development, interface design and digital
+                projects that are useful, modern and accessible.
+              </p>
+
+              <p>
+                I enjoy learning through practice, creating concrete projects
+                and improving my technical and creative skills.
+              </p>
+            </div>
+
+            <div class="about-mini-grid">
+              <div class="card mini-card">
+                <h3>Web development</h3>
+
+                <p>Front-end development with HTML, CSS and JavaScript.</p>
+              </div>
+
+              <div class="card mini-card">
+                <h3>Design</h3>
+
+                <p>Modern, readable and pleasant interfaces.</p>
+              </div>
+
+              <div class="card mini-card">
+                <h3>Goal</h3>
+
+                <p>Improve my skills and contribute to meaningful projects.</p>
+              </div>
+
+              <div class="card mini-card">
+                <h3>Method</h3>
+
+                <p>Learn, test, correct and improve.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section section-pink">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">Projects</p>
+
+            <h2 class="section-title">Some achievements</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article
+              class="card project-card"
+              onclick="window.open('https://github.com/')"
+            >
+              <h3>Tardis SNCF Dashboard</h3>
+
+              <p>
+                Interactive dashboard around SNCF delays, including data
+                visualization and machine learning.
+              </p>
+
+              <div class="tags">
+                <span>Python</span>
+                <span>Streamlit</span>
+                <span>ML</span>
+              </div>
+            </article>
+
+            <article
+              class="card project-card"
+              onclick="window.open('https://github.com/')"
+            >
+              <h3>Tanaland</h3>
+
+              <p>
+                Application concept focused on women, health and well-being with
+                a modern interface.
+              </p>
+
+              <div class="tags">
+                <span>UI/UX</span>
+                <span>Figma</span>
+                <span>Front-end</span>
+              </div>
+            </article>
+
+            <article
+              class="card project-card"
+              onclick="window.open('https://github.com/')"
+            >
+              <h3>E-Todo</h3>
+
+              <p>
+                Task management application with a modern and intuitive
+                interface.
+              </p>
+
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </article>
+
+            <article
+              class="card project-card"
+              onclick="window.open('https://github.com/')"
+            >
+              <h3>Eliza</h3>
+
+              <p>
+                Golf chatbot project designed to introduce younger audiences to
+                golf.
+              </p>
+
+              <div class="tags">
+                <span>AI</span>
+                <span>Chatbot</span>
+                <span>Business</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">Skills</p>
+
+            <h2 class="section-title">What I am developing</h2>
+          </div>
+
+          <div class="skills-grid">
+            <div class="card skill-box">
+              <h3>Front-end</h3>
+
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+
+            <div class="card skill-box">
+              <h3>Programming</h3>
+
+              <div class="tags">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Algorithms</span>
+              </div>
+            </div>
+
+            <div class="card skill-box">
+              <h3>Tools</h3>
+
+              <div class="tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Docker</span>
+              </div>
+            </div>
+
+            <div class="card skill-box">
+              <h3>Design</h3>
+
+              <div class="tags">
+                <span>UI/UX</span>
+                <span>Figma</span>
+                <span>Organisation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="growth" class="section section-pink">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">Growth</p>
+
+            <h2 class="section-title">What I learned this year</h2>
+          </div>
+
+          <div class="timeline">
+            <div class="card timeline-item">
+              <h3>Concrete projects</h3>
+
+              <p>
+                I learned how to transform an idea into a structured and
+                functional project.
+              </p>
+            </div>
+
+            <div class="card timeline-item">
+              <h3>Work organisation</h3>
+
+              <p>
+                I improved my project management, teamwork and organisation
+                skills.
+              </p>
+            </div>
+
+            <div class="card timeline-item">
+              <h3>User experience</h3>
+
+              <p>
+                I learned the importance of readability, structure and
+                accessibility.
+              </p>
+            </div>
+
+            <div class="card timeline-item">
+              <h3>Professional mindset</h3>
+
+              <p>
+                I learned how to present my work clearly and improve my projects
+                over time.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experiences" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">Experiences</p>
+
+            <h2 class="section-title">Beyond school projects</h2>
+          </div>
+
+          <div class="experience-grid">
+            <div class="card experience-card">
+              <h3>Associations</h3>
+
+              <p>
+                I am interested in projects with a positive and meaningful
+                impact.
+              </p>
+            </div>
+
+            <div class="card experience-card">
+              <h3>Personal interests</h3>
+
+              <p>
+                I am curious about design, communication and digital
+                technologies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cv" class="section section-pink">
+        <div class="container">
+          <div class="cv-box card">
+            <div>
+              <p class="section-subtitle">CV</p>
+
+              <h2 class="section-title">Download my resume</h2>
+
+              <p>You can download my CV or visit my LinkedIn profile.</p>
+
+              <div class="cv-links">
+                <a
+                  href="CV-Loreana-Cecchi.pdf"
+                  download
+                  class="btn btn-primary"
+                >
+                  Download my CV
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/loreana-cecchi-profil/"
+                  target="_blank"
+                  class="btn btn-secondary"
+                >
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">Contact</p>
+
+            <h2 class="section-title">Contact me</h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="card contact-info">
+              <h3>My contact information</h3>
+
+              <p>
+                <strong>Email:</strong>
+
+                <a href="mailto:lcecchi83@gmail.com"> lcecchi83@gmail.com </a>
+              </p>
+
+              <p>
+                <strong>GitHub:</strong>
+
+                <a href="https://github.com/loreanaccechi" target="_blank">
+                  github.com/loreanaccechi
+                </a>
+              </p>
+
+              <p>
+                <strong>LinkedIn:</strong>
+
+                <a
+                  href="https://www.linkedin.com/in/loreana-cecchi-profil/"
+                  target="_blank"
+                >
+                  My LinkedIn profile
+                </a>
+              </p>
+            </div>
+
+            <form class="card contact-form" id="contact-form">
+              <div class="form-group">
+                <label for="name"> Name </label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email"> Email </label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message"> Message </label>
+
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="Your message"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                Send message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 • Loreana Cecchi • Portfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
