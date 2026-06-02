@@ -53,7 +53,6 @@ Mon portfolio contient plusieurs projets réalisés durant ma première année e
 - Best Practices : 100
 - SEO : 100
 
-(Capture Lighthouse à ajouter ici)
 
 ---
 
