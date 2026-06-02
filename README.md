@@ -74,4 +74,4 @@ Mon portfolio sera complété progressivement au fil de mes projets et de mon pa
 
 ---
 
-Loreana Cecchi, en première année de Bacehlor à Epitech Paris.
+Loreana Cecchi, en première année de Bachelor à Epitech Paris.
